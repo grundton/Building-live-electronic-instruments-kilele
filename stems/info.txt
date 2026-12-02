@@ -1,0 +1,6 @@
+Place your stems here and name them:
+bass.wav
+drums.wav
+instrumental.wav
+other.wav
+vocals.wav
